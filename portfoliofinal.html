@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tirumalarao | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f0f0f0;
+      color: #111;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 20px;
+      background: #111;
+      color: #fff;
+    }
+
+    nav a {
+      color: #e0e0e0;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 18px;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #00f7ff;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background: #000;
+      color: #fff;
+      padding: 0;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .hero-container {
+      display: flex;
+      height: 100%;
+      width: 100%;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: stretch;
+    }
+
+    .hero-text {
+      flex: 1;
+      padding: 100px 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero-text h4 {
+      font-size: 16px;
+      color: #aaa;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .hero-text h1 {
+      font-size: 56px;
+      font-weight: 800;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .hero-text h1 span {
+      color: #00f7ff;
+    }
+
+    .hero-text p {
+      font-size: 20px;
+      color: #ccc;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      border: 2px solid #00f7ff;
+      color: #00f7ff;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #00f7ff;
+      color: #000;
+    }
+
+    .hero-image {
+      flex: 1;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* OTHER SECTIONS */
+    .section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      color: #00f7ff;
+      text-align: center;
+    }
+
+    p, ul {
+      font-size: 18px;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .project-card, .skill-card, .contact-card {
+      background: #fff;
+      border-radius: 20px;
+      width: 280px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .project-card:hover,
+    .skill-card:hover,
+    .contact-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 40px rgba(0, 255, 255, 0.4);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+
+    .desc h3 {
+      color: #00f7ff;
+      margin-bottom: 10px;
+    }
+
+    .skills, .contacts {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <h4>Hi, I'm Tirumalarao</h4>
+        <h1>I’m a <span>Full Stack Developer</span></h1>
+        <p>I build immersive, responsive, and interactive web experiences using HTML, CSS, JavaScript, JSP, and PostgreSQL.</p>
+        <a href="#projects" class="btn">View My Projects</a>
+      </div>
+      <div class="hero-image">
+        <img src="https://i.postimg.cc/XYKjdv89/764f200d-1da6-47ca-a61d-ca420d230c1e-removebg-preview.png" alt="Tirumalarao">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <h2>About Me</h2>
+    <p>I am a passionate Full Stack Web Developer with experience in designing and building responsive, interactive, and visually engaging websites and applications. I specialize in HTML, CSS, JavaScript, JSP, and PostgreSQL.</p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <a href="https://venk829.github.io/showtime/showtime/index.html" target="_blank">
+          <img src="https://i.postimg.cc/TY502Cqf/Screenshot-2025-04-23-132424.png" alt="movie ticket">
+          <div class="desc">
+            <h3>Movie Ticket Booking</h3>
+            <p>This project is used to book a ticket online.</p>
+          </div>
+        </a>
+      </div>
+      <div class="project-card">
+        <a href="https://venk829.github.io/Cart/cart.html" target="_blank">
+          <img src="https://i.postimg.cc/VLmhgt0s/Screenshot-51.png" alt="cart">
+          <div class="desc">
+            <h3>Wiggle Wags</h3>
+            <p>This project is used to add products to cart.</p>
+          </div>
+        </a>
+      </div>
+      <div class="project-card">
+        <a href="https://venk829.github.io/Ticket-booking/ticket%20booking.html" target="_blank">
+          <img src="https://i.postimg.cc/htkP3gF0/Screenshot-2.png" alt="bus ticket">
+          <div class="desc">
+            <h3>Bus Ticket Booking</h3>
+            <p>This project is used to book a ticket online.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill-card">HTML, CSS, JavaScript</div>
+      <div class="skill-card">Java, JSP, PostgreSQL</div>
+      <div class="skill-card">Responsive Design, UI/UX</div>
+      <div class="skill-card">3D Animations and Effects</div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <h2>Contact</h2>
+    <div class="contacts">
+      <div class="contact-card">Email: venkypallapu1@gmail.com</div>
+      <div class="contact-card"><a href="https://github.com/venk829" target="_blank">GitHub</a></div>
+      <div class="contact-card"><a href="https://linkedin.com/in/tirumalarao-pallapu-a02a3a312" target="_blank">LinkedIn</a></div>
+    </div>
+  </section>
+</body>
+</html>
